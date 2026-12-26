@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://0xdu8eirgoku"]
 
 [ext_resource type="Script" uid="uid://coln84fdlp385" path="res://game_assets/player/player.gd" id="1_rkbax"]
-[ext_resource type="Texture2D" uid="uid://c07m80rq2720e" path="res://game_assets/player/player.png" id="2_rkbax"]
+[ext_resource type="Texture2D" uid="uid://bcrrrkuwhp3y6" path="res://assprite/player_buff_1.png" id="2_hh3fn"]
 [ext_resource type="PackedScene" uid="uid://bfnn1ansuqnmu" path="res://game_assets/grid_movement_c.tscn" id="3_g1dw6"]
 [ext_resource type="Script" uid="uid://dp8ioshac5v3b" path="res://game_assets/player/inventory/inventory.gd" id="4_yw30f"]
 [ext_resource type="Script" uid="uid://dg23xi0hfwp17" path="res://game_assets/player/movement_indicator.gd" id="6_gtan3"]
@@ -13,8 +13,11 @@ y_sort_enabled = true
 script = ExtResource("1_rkbax")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1261806961]
-texture = ExtResource("2_rkbax")
+texture = ExtResource("2_hh3fn")
+centered = false
+offset = Vector2(-32, -32)
 hframes = 3
+vframes = 2
 frame = 2
 region_rect = Rect2(32, 160, 32, 32)
 

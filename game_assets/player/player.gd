@@ -12,6 +12,9 @@ var step_len := 1
 @onready var inventory: Inventory = $Inventory
 @onready var sprite := $Sprite2D
 
+# alternative sprites
+
+
 # Timer that handles held movement inputs
 @onready var automove_timer: Timer = $AutoMove;
 
@@ -42,16 +45,17 @@ func _physics_process(delta: float) -> void:
 			if not screen_rect.has_point(get_canvas_transform() * player_pos):
 				Global.player_outside_screen.emit(movement.facing)
 			
+			var temp_offset = 3
 			match input:
 				Vector2i.UP:
-					sprite.frame = 2
+					sprite.frame = 2 + temp_offset
 				Vector2i.DOWN:
-					sprite.frame = 1
+					sprite.frame = 1 + temp_offset
 				Vector2i.RIGHT:
-					sprite.frame = 0
+					sprite.frame = 0 + temp_offset
 					sprite.flip_h = false
 				Vector2i.LEFT:
-					sprite.frame = 0
+					sprite.frame = 0 + temp_offset
 					sprite.flip_h = true
 			$"Sprite2D".scale.y = 1.2;
 			$"Sprite2D".scale.x = 0.8;
